@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F6F8FC">
+  <meta name="description" content="DEVORA is an Autonomous Software Development Platform prototype that visualizes planning, design, coding, testing, and debugging in one coordinated workflow.">
+  <title>DEVORA - Autonomous Software Development Platform</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("devora_theme_v1");
+      if (savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      } else {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="landing-page">
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <header class="landing-header">
+    <div class="landing-container landing-nav">
+      <a class="brand" href="index.html" aria-label="DEVORA home">
+        <span class="brand-mark">D</span><span class="brand-name">DEVORA</span>
+      </a>
+      <button class="landing-menu-btn" id="landingMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="landingNavLinks">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+      <nav class="landing-nav-links" id="landingNavLinks" aria-label="Primary">
+        <a href="#features">Platform</a>
+        <a href="#workflow">How it works</a>
+        <a href="pages/about.html">About</a>
+      </nav>
+      <div class="landing-nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon icon-sm theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon icon-sm theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="theme-toggle-label">Light</span>
+        </button>
+        <a class="button button-quiet button-sm" href="pages/login.html">Log in</a>
+        <a class="button button-primary button-sm" href="pages/signup.html">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="landing-hero" id="top">
+      <div class="landing-hero-bg" aria-hidden="true">
+        <span class="hero-orb hero-orb-a"></span>
+        <span class="hero-orb hero-orb-b"></span>
+        <span class="hero-grid"></span>
+      </div>
+      <div class="landing-container landing-hero-grid">
+        <div class="landing-hero-copy">
+          <p class="hero-kicker landing-reveal" style="--reveal-delay: 40ms;">
+            <span class="hero-kicker-line"></span>
+            <span class="brand-name">DEVORA</span>
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            <span>Autonomous Command Studio</span>
+          </p>
+          <h1 class="landing-reveal" style="--reveal-delay: 120ms;">
+            <span class="hero-title-top">Autonomous Software</span>
+            <span class="hero-title-main">Development <span class="accent-gradient-text">Platform</span></span>
+          </h1>
+          <p class="landing-lead landing-reveal" style="--reveal-delay: 200ms;">
+            DEVORA orchestrates planning, design, coding, testing, and debugging into one intelligent workflow.
+            Move from requirement to delivery with a command center built for clarity, speed, and control.
+          </p>
+          <div class="landing-cta-row landing-reveal" style="--reveal-delay: 280ms;">
+            <a class="button button-primary" href="pages/signup.html">Register</a>
+            <a class="button button-secondary hero-secondary-btn" href="pages/login.html">Log in</a>
+          </div>
+          <div class="landing-trust-row landing-reveal" style="--reveal-delay: 360ms;" aria-label="Platform highlights">
+            <span class="landing-trust-pill"><span class="dot" style="background:#8B6CFF"></span>5 coordinated agents</span>
+            <span class="landing-trust-pill"><span class="dot" style="background:#3D7BFF"></span>Workflow visibility</span>
+            <span class="landing-trust-pill"><span class="dot" style="background:#FF7A90"></span>Frontend prototype</span>
+          </div>
+          <p class="demo-note landing-demo-note landing-reveal" style="--reveal-delay: 430ms;">
+            <strong>Simulated visualization:</strong> DEVORA is a frontend prototype. Agent activity and workflow automation are visual demos only - no real AI backend is connected.
+          </p>
+        </div>
+
+        <div class="landing-hero-visual landing-reveal landing-reveal-visual" style="--reveal-delay: 220ms;">
+          <div class="orchestration-card" aria-label="DEVORA AI orchestration visualization">
+            <div class="orchestration-card-top">
+              <div>
+                <p class="eyebrow">DEVORA AI ORCHESTRATION CORE</p>
+                <p class="orchestration-sub">Simulated agent coordination preview</p>
+              </div>
+              <span class="sim-badge"><span class="sim-badge-dot"></span>Simulated</span>
+            </div>
+
+            <div class="orchestration-visual">
+              <svg class="orchestration-svg" viewBox="0 0 520 520" role="img" aria-label="Central DEVORA core connected to Planning, Design, Coding, Testing, and Debugging agents">
+                <defs>
+                  <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#5AA9FF" stop-opacity="0.95"/>
+                    <stop offset="55%" stop-color="#3D7BFF" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#3D7BFF" stop-opacity="0"/>
+                  </radialGradient>
+                  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                    <feGaussianBlur stdDeviation="4" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+
+                <circle cx="260" cy="260" r="188" class="orbit-ring orbit-ring-outer"></circle>
+                <circle cx="260" cy="260" r="132" class="orbit-ring orbit-ring-mid"></circle>
+                <circle cx="260" cy="260" r="84" class="orbit-ring orbit-ring-inner"></circle>
+
+                <line x1="260" y1="260" x2="260" y2="82" class="agent-link" data-agent-link="planning"></line>
+                <line x1="260" y1="260" x2="429" y2="205" class="agent-link" data-agent-link="design"></line>
+                <line x1="260" y1="260" x2="364" y2="404" class="agent-link" data-agent-link="coding"></line>
+                <line x1="260" y1="260" x2="156" y2="404" class="agent-link" data-agent-link="testing"></line>
+                <line x1="260" y1="260" x2="91" y2="205" class="agent-link" data-agent-link="debugging"></line>
+
+                <circle r="4" class="data-packet packet-planning" style="--packet-color:#8B6CFF"><animateMotion dur="3.2s" repeatCount="indefinite" path="M260,260 L260,82" /></circle>
+                <circle r="4" class="data-packet packet-design" style="--packet-color:#4CC9F0"><animateMotion dur="3.6s" repeatCount="indefinite" path="M260,260 L429,205" /></circle>
+                <circle r="4" class="data-packet packet-coding" style="--packet-color:#3D7BFF"><animateMotion dur="3.4s" repeatCount="indefinite" path="M260,260 L364,404" /></circle>
+                <circle r="4" class="data-packet packet-testing" style="--packet-color:#2ECF8E"><animateMotion dur="3.8s" repeatCount="indefinite" path="M260,260 L156,404" /></circle>
+                <circle r="4" class="data-packet packet-debugging" style="--packet-color:#FF7A7A"><animateMotion dur="3.5s" repeatCount="indefinite" path="M260,260 L91,205" /></circle>
+
+                <g class="orbit-spin orbit-spin-slow">
+                  <circle cx="260" cy="72" r="3" fill="#5AA9FF" class="orbit-dot"></circle>
+                  <circle cx="448" cy="260" r="2.5" fill="#B7A6FF" class="orbit-dot"></circle>
+                  <circle cx="260" cy="448" r="3" fill="#FF8A9D" class="orbit-dot"></circle>
+                  <circle cx="72" cy="260" r="2.5" fill="#4CC9F0" class="orbit-dot"></circle>
+                </g>
+
+                <circle cx="260" cy="260" r="74" fill="url(#coreGlow)" class="core-glow"></circle>
+                <circle cx="260" cy="260" r="52" class="core-outer"></circle>
+                <circle cx="260" cy="260" r="40" class="core-inner"></circle>
+                <text x="260" y="252" text-anchor="middle" class="core-label-top">DEVORA</text>
+                <text x="260" y="272" text-anchor="middle" class="core-label-sub">CORE</text>
+
+                <g class="agent-node" data-agent-node="planning" transform="translate(260 82)">
+                  <circle r="34" class="agent-node-halo" style="--node-color:#8B6CFF"></circle>
+                  <circle r="28" class="agent-node-circle"></circle>
+                  <text y="5" text-anchor="middle" class="agent-node-icon">&#10022;</text>
+                  <text y="56" text-anchor="middle" class="agent-node-label">Planning</text>
+                </g>
+                <g class="agent-node" data-agent-node="design" transform="translate(429 205)">
+                  <circle r="34" class="agent-node-halo" style="--node-color:#4CC9F0"></circle>
+                  <circle r="28" class="agent-node-circle"></circle>
+                  <text y="5" text-anchor="middle" class="agent-node-icon">&#9670;</text>
+                  <text y="56" text-anchor="middle" class="agent-node-label">Design</text>
+                </g>
+                <g class="agent-node" data-agent-node="coding" transform="translate(364 404)">
+                  <circle r="34" class="agent-node-halo" style="--node-color:#3D7BFF"></circle>
+                  <circle r="28" class="agent-node-circle"></circle>
+                  <text y="5" text-anchor="middle" class="agent-node-icon">&lt;/&gt;</text>
+                  <text y="56" text-anchor="middle" class="agent-node-label">Coding</text>
+                </g>
+                <g class="agent-node" data-agent-node="testing" transform="translate(156 404)">
+                  <circle r="34" class="agent-node-halo" style="--node-color:#2ECF8E"></circle>
+                  <circle r="28" class="agent-node-circle"></circle>
+                  <text y="5" text-anchor="middle" class="agent-node-icon">&#10003;</text>
+                  <text y="56" text-anchor="middle" class="agent-node-label">Testing</text>
+                </g>
+                <g class="agent-node" data-agent-node="debugging" transform="translate(91 205)">
+                  <circle r="34" class="agent-node-halo" style="--node-color:#FF7A7A"></circle>
+                  <circle r="28" class="agent-node-circle"></circle>
+                  <text y="5" text-anchor="middle" class="agent-node-icon">&#8634;</text>
+                  <text y="56" text-anchor="middle" class="agent-node-label">Debugging</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="orchestration-caption">
+              <span class="caption-dot"></span>
+              <span>Interactive simulated workflow demo below. <strong>No real AI backend connected.</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section-light" id="features">
+      <div class="landing-container">
+        <div class="landing-section-heading">
+          <p class="eyebrow landing-reveal-on-scroll">THE PLATFORM</p>
+          <h2 class="landing-reveal-on-scroll">A premium command center for autonomous software delivery.</h2>
+          <p class="muted landing-reveal-on-scroll">DEVORA brings structure, visibility, and momentum to every stage of development - from the first requirement to the final review.</p>
+        </div>
+        <div class="landing-feature-grid">
+          <article class="landing-feature-card landing-reveal-on-scroll">
+            <div class="landing-feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="m4.93 4.93 2.12 2.12"/><path d="m16.95 16.95 2.12 2.12"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="m4.93 19.07 2.12-2.12"/><path d="m16.95 7.05 2.12-2.12"/></svg></div>
+            <h3>Orchestrated agent workflow</h3>
+            <p>Five specialized agents coordinate across planning, design, coding, testing, and debugging with clear handoffs.</p>
+          </article>
+          <article class="landing-feature-card landing-reveal-on-scroll">
+            <div class="landing-feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+            <h3>Real-time progress visibility</h3>
+            <p>Understand what is happening, what is next, and what is complete through clean status and progress signals.</p>
+          </article>
+          <article class="landing-feature-card landing-reveal-on-scroll">
+            <div class="landing-feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+            <h3>Structured project outputs</h3>
+            <p>Keep requirements, outputs, notes, and activity history organized in one professional workspace.</p>
+          </article>
+          <article class="landing-feature-card landing-reveal-on-scroll">
+            <div class="landing-feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3 8-10V7l-8-4-8 4v5c0 7 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Designed for trust and clarity</h3>
+            <p>Premium visuals with transparent labeling, so simulated demos are impressive without pretending to be real AI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section-dark" id="workflow">
+      <div class="landing-container">
+        <div class="landing-section-heading landing-section-heading-dark">
+          <p class="eyebrow landing-reveal-on-scroll">HOW IT WORKS</p>
+          <h2 class="landing-reveal-on-scroll">Watch the DEVORA agents collaborate.</h2>
+          <p class="muted landing-reveal-on-scroll">Select an agent or play the workflow demo to see how a requirement moves through the autonomous development pipeline. <span class="inline-sim-note">Simulated frontend visualization.</span></p>
+        </div>
+
+        <div class="workflow-demo landing-reveal-on-scroll" id="workflowDemo">
+          <div class="workflow-demo-left">
+            <div class="workflow-controls">
+              <button class="button button-primary button-sm" type="button" id="workflowPlay" aria-pressed="false">Play demo</button>
+              <button class="button button-secondary button-sm" type="button" id="workflowPause" aria-pressed="false">Pause</button>
+              <span class="workflow-demo-status" id="workflowDemoStatus"><span class="status-live-dot" aria-hidden="true"></span><span id="workflowDemoStatusText">Ready to preview</span></span>
+            </div>
+
+            <div class="workflow-agent-selectors" aria-label="Select an agent stage">
+              <button class="agent-select is-active" type="button" data-agent="planning" aria-pressed="true" aria-controls="workflowDetailPanel" style="--agent-color:#8B6CFF;">
+                <span class="agent-select-top"><span class="agent-select-num">01</span><span class="agent-select-icon">&#10022;</span></span>
+                <span class="agent-select-name">Planning</span>
+                <span class="agent-select-state" data-agent-state>Active</span>
+              </button>
+              <button class="agent-select" type="button" data-agent="design" aria-pressed="false" aria-controls="workflowDetailPanel" style="--agent-color:#4CC9F0;">
+                <span class="agent-select-top"><span class="agent-select-num">02</span><span class="agent-select-icon">&#9670;</span></span>
+                <span class="agent-select-name">Design</span>
+                <span class="agent-select-state" data-agent-state>Queued</span>
+              </button>
+              <button class="agent-select" type="button" data-agent="coding" aria-pressed="false" aria-controls="workflowDetailPanel" style="--agent-color:#3D7BFF;">
+                <span class="agent-select-top"><span class="agent-select-num">03</span><span class="agent-select-icon">&lt;/&gt;</span></span>
+                <span class="agent-select-name">Coding</span>
+                <span class="agent-select-state" data-agent-state>Queued</span>
+              </button>
+              <button class="agent-select" type="button" data-agent="testing" aria-pressed="false" aria-controls="workflowDetailPanel" style="--agent-color:#2ECF8E;">
+                <span class="agent-select-top"><span class="agent-select-num">04</span><span class="agent-select-icon">&#10003;</span></span>
+                <span class="agent-select-name">Testing</span>
+                <span class="agent-select-state" data-agent-state>Queued</span>
+              </button>
+              <button class="agent-select" type="button" data-agent="debugging" aria-pressed="false" aria-controls="workflowDetailPanel" style="--agent-color:#FF7A7A;">
+                <span class="agent-select-top"><span class="agent-select-num">05</span><span class="agent-select-icon">&#8634;</span></span>
+                <span class="agent-select-name">Debugging</span>
+                <span class="agent-select-state" data-agent-state>Queued</span>
+              </button>
+            </div>
+
+            <div class="workflow-progress-wrap">
+              <div class="workflow-progress-meta">
+                <span id="workflowStepLabel">Step 1 of 5 - Planning Agent</span>
+                <strong id="workflowProgressValue">20%</strong>
+              </div>
+              <div class="progress-track workflow-progress-track" aria-hidden="true">
+                <span id="workflowProgressBar" style="width:20%"></span>
+              </div>
+              <p class="workflow-sim-note">Demo only. This animation simulates agent handoffs and does not represent real AI execution.</p>
+            </div>
+          </div>
+
+          <div class="workflow-demo-right">
+            <div class="workflow-detail-panel" id="workflowDetailPanel" aria-live="polite">
+              <p class="eyebrow">ACTIVE AGENT</p>
+              <div class="workflow-detail-head">
+                <div class="workflow-detail-icon" id="workflowDetailIcon" style="--agent-color:#8B6CFF;">&#10022;</div>
+                <div>
+                  <h3 id="workflowDetailTitle">Planning Agent</h3>
+                  <p id="workflowDetailRole">Transforms requirements into a clear execution roadmap.</p>
+                </div>
+              </div>
+              <div class="workflow-detail-body">
+                <div class="workflow-detail-block">
+                  <span class="workflow-detail-label">Current activity (simulated)</span>
+                  <p id="workflowDetailActivity">Analyzing the project requirement, defining scope, and mapping the development milestones.</p>
+                </div>
+                <div class="workflow-detail-grid">
+                  <div class="workflow-detail-block">
+                    <span class="workflow-detail-label">Input</span>
+                    <p id="workflowDetailInput">Project requirement &amp; goals</p>
+                  </div>
+                  <div class="workflow-detail-block">
+                    <span class="workflow-detail-label">Output</span>
+                    <p id="workflowDetailOutput">Structured development plan</p>
+                  </div>
+                </div>
+                <div class="workflow-activity-feed" id="workflowActivityFeed">
+                  <div class="workflow-activity-item"><span class="activity-pip"></span><span>Requirement received by DEVORA Core</span></div>
+                  <div class="workflow-activity-item"><span class="activity-pip"></span><span>Planning Agent activated (simulated)</span></div>
+                  <div class="workflow-activity-item"><span class="activity-pip"></span><span>Roadmap draft prepared for handoff</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section landing-section-light">
+      <div class="landing-container landing-cta-panel landing-reveal-on-scroll">
+        <div>
+          <p class="eyebrow">READY TO EXPLORE DEVORA?</p>
+          <h2>Experience the future-facing workflow, built with clarity.</h2>
+          <p class="muted">Create a demo account or log in to explore the DEVORA workspace and its simulated multi-agent development flow.</p>
+        </div>
+        <div class="landing-cta-row">
+          <a class="button button-primary" href="pages/signup.html">Create account</a>
+          <a class="button button-secondary" href="pages/login.html">Log in</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <div class="landing-container landing-footer-inner">
+      <div>
+        <div class="footer-brand"><span class="brand-mark small">D</span><span>DEVORA</span></div>
+        <p class="muted">A frontend prototype for an Autonomous Software Development Platform.</p>
+      </div>
+      <div class="landing-footer-links">
+        <div>
+          <p class="landing-footer-title">Product</p>
+          <a href="pages/about.html">About</a>
+          <a href="pages/terms.html">Terms &amp; Conditions</a>
+          <a href="pages/privacy.html">Privacy Policy</a>
+        </div>
+        <div>
+          <p class="landing-footer-title">Connect</p>
+          <a href="https://github.com/your-github-username/devora" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+          <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+          <a href="mailto:hello@devora.example">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="landing-container landing-footer-bottom">
+      <p>(c) <span id="landingYear"></span> DEVORA. Frontend prototype.</p>
+      <p>Simulated workflow - Local browser storage - No real AI backend</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-landing-anim');
+      const menuBtn = document.getElementById('landingMenuBtn');
+      const navLinks = document.getElementById('landingNavLinks');
+      const year = document.getElementById('landingYear');
+      if (year) year.textContent = new Date().getFullYear();
+      if (menuBtn && navLinks) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = navLinks.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        navLinks.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navLinks.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const revealItems = Array.prototype.slice.call(document.querySelectorAll('.landing-reveal-on-scroll'));
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (revealItems.length) {
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+          revealItems.forEach(function (el) { el.classList.add('is-visible'); });
+        } else {
+          const groups = new Map();
+          revealItems.forEach(function (el) {
+            const parent = el.parentElement;
+            if (!groups.has(parent)) groups.set(parent, []);
+            groups.get(parent).push(el);
+          });
+          groups.forEach(function (items) {
+            if (items.length < 2) return;
+            items.forEach(function (el, index) { el.style.setProperty('--reveal-delay', (index * 90) + 'ms'); });
+          });
+          const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            });
+          }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+          revealItems.forEach(function (el) { observer.observe(el); });
+        }
+      }
+
+      const AGENTS = [
+        { key: 'planning', name: 'Planning Agent', icon: '\u2726', color: '#8B6CFF', role: 'Transforms requirements into a clear execution roadmap.', activity: 'Analyzing the project requirement, defining scope, and mapping the development milestones.', input: 'Project requirement & goals', output: 'Structured development plan', feed: ['Requirement received by DEVORA Core', 'Planning Agent activated (simulated)', 'Roadmap draft prepared for handoff'] },
+        { key: 'design', name: 'Design Agent', icon: '\u25C8', color: '#4CC9F0', role: 'Shapes the solution structure and user experience.', activity: 'Designing the system flow, interface structure, and component layout for the planned scope.', input: 'Approved development plan', output: 'UI/UX structure & design direction', feed: ['Planning handoff received', 'Design Agent activated (simulated)', 'Interface blueprint prepared for coding'] },
+        { key: 'coding', name: 'Coding Agent', icon: '</>', color: '#3D7BFF', role: 'Turns the plan and design into implementation structure.', activity: 'Generating implementation modules, integrating project logic, and preparing development outputs.', input: 'Design blueprint & plan', output: 'Implementation preview & code structure', feed: ['Design handoff received', 'Coding Agent activated (simulated)', 'Implementation preview prepared for testing'] },
+        { key: 'testing', name: 'Testing Agent', icon: '\u2713', color: '#2ECF8E', role: 'Validates quality through structured checks.', activity: 'Running simulated test scenarios, checking edge cases, and validating workflow reliability.', input: 'Implementation preview', output: 'Test results & quality notes', feed: ['Code handoff received', 'Testing Agent activated (simulated)', 'Quality report prepared for debugging review'] },
+        { key: 'debugging', name: 'Debugging Agent', icon: '\u21BB', color: '#FF7A7A', role: 'Refines issues and prepares the final handoff.', activity: 'Reviewing detected issues, applying fixes, and confirming the workflow is ready for delivery.', input: 'Test results & issue list', output: 'Refined delivery-ready output', feed: ['Testing handoff received', 'Debugging Agent activated (simulated)', 'Workflow completed and ready for review'] }
+      ];
+
+      const buttons = Array.prototype.slice.call(document.querySelectorAll('[data-agent]'));
+      const detailIcon = document.getElementById('workflowDetailIcon');
+      const detailTitle = document.getElementById('workflowDetailTitle');
+      const detailRole = document.getElementById('workflowDetailRole');
+      const detailActivity = document.getElementById('workflowDetailActivity');
+      const detailInput = document.getElementById('workflowDetailInput');
+      const detailOutput = document.getElementById('workflowDetailOutput');
+      const feed = document.getElementById('workflowActivityFeed');
+      const stepLabel = document.getElementById('workflowStepLabel');
+      const progressValue = document.getElementById('workflowProgressValue');
+      const progressBar = document.getElementById('workflowProgressBar');
+      const playBtn = document.getElementById('workflowPlay');
+      const pauseBtn = document.getElementById('workflowPause');
+      const statusText = document.getElementById('workflowDemoStatusText');
+      const statusDot = document.querySelector('.status-live-dot');
+      const nodes = Array.prototype.slice.call(document.querySelectorAll('[data-agent-node]'));
+      const links = Array.prototype.slice.call(document.querySelectorAll('[data-agent-link]'));
+
+      if (!buttons.length || !detailTitle || !playBtn || !pauseBtn) return;
+
+      let activeIndex = 0;
+      let timer = null;
+      let isPlaying = false;
+
+      function setStatus(text, mode) {
+        if (statusText) statusText.textContent = text;
+        if (!statusDot) return;
+        statusDot.classList.remove('is-paused', 'is-complete');
+        if (mode) statusDot.classList.add(mode);
+      }
+
+      function render(index, opts) {
+        const options = opts || {};
+        activeIndex = index;
+        const agent = AGENTS[index];
+        const pct = Math.round(((index + 1) / AGENTS.length) * 100);
+        buttons.forEach(function (btn, i) {
+          const isActive = i === index;
+          const isDone = i < index;
+          btn.classList.toggle('is-active', isActive);
+          btn.classList.toggle('is-done', isDone);
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          const state = btn.querySelector('[data-agent-state]');
+          if (state) state.textContent = isActive ? (isPlaying ? 'Running' : 'Selected') : (isDone ? 'Completed' : 'Queued');
+        });
+        nodes.forEach(function (node) {
+          const key = node.getAttribute('data-agent-node');
+          const i = AGENTS.findIndex(function (a) { return a.key === key; });
+          node.classList.toggle('is-active', i === index);
+          node.classList.toggle('is-done', i < index);
+        });
+        links.forEach(function (link) {
+          const key = link.getAttribute('data-agent-link');
+          const i = AGENTS.findIndex(function (a) { return a.key === key; });
+          link.classList.toggle('is-active', i === index);
+          link.classList.toggle('is-done', i < index);
+        });
+        if (detailIcon) { detailIcon.textContent = agent.icon; detailIcon.style.setProperty('--agent-color', agent.color); }
+        detailTitle.textContent = agent.name;
+        detailRole.textContent = agent.role;
+        detailActivity.textContent = agent.activity;
+        detailInput.textContent = agent.input;
+        detailOutput.textContent = agent.output;
+        if (feed) {
+          feed.innerHTML = agent.feed.map(function (item) {
+            return '<div class="workflow-activity-item"><span class="activity-pip"></span><span>' + item + '</span></div>';
+          }).join('');
+        }
+        if (stepLabel) stepLabel.textContent = 'Step ' + (index + 1) + ' of ' + AGENTS.length + ' - ' + agent.name;
+        if (progressValue) progressValue.textContent = pct + '%';
+        if (progressBar) progressBar.style.width = pct + '%';
+        if (options.completed) setStatus('Workflow preview completed (simulated)', 'is-complete');
+        else if (isPlaying) setStatus('Running simulated workflow demo', '');
+        else setStatus('Paused at ' + agent.name + ' (simulated)', 'is-paused');
+      }
+
+      function stopTimer() { if (timer) { window.clearInterval(timer); timer = null; } }
+      function pauseDemo(message) {
+        isPlaying = false; stopTimer();
+        playBtn.setAttribute('aria-pressed', 'false'); pauseBtn.setAttribute('aria-pressed', 'true');
+        playBtn.textContent = 'Play demo'; render(activeIndex);
+        if (message) setStatus(message, 'is-paused');
+      }
+      function completeDemo() {
+        isPlaying = false; stopTimer();
+        playBtn.setAttribute('aria-pressed', 'false'); pauseBtn.setAttribute('aria-pressed', 'false');
+        playBtn.textContent = 'Replay demo'; render(AGENTS.length - 1, { completed: true });
+        buttons.forEach(function (btn) { const state = btn.querySelector('[data-agent-state]'); if (state) state.textContent = 'Completed'; });
+      }
+      function playDemo() {
+        if (reduceMotion) { render(activeIndex); setStatus('Step-by-step preview (reduced motion). Use agent buttons to navigate.', 'is-paused'); return; }
+        if (isPlaying) return;
+        if (activeIndex >= AGENTS.length - 1 && playBtn.textContent === 'Replay demo') activeIndex = 0;
+        isPlaying = true; playBtn.setAttribute('aria-pressed', 'true'); pauseBtn.setAttribute('aria-pressed', 'false'); playBtn.textContent = 'Playing...';
+        render(activeIndex); stopTimer();
+        timer = window.setInterval(function () {
+          if (activeIndex < AGENTS.length - 1) { activeIndex += 1; render(activeIndex); }
+          else { completeDemo(); }
+        }, 1800);
+      }
+
+      buttons.forEach(function (btn, index) {
+        btn.addEventListener('click', function () {
+          if (isPlaying) pauseDemo('Paused for manual selection (simulated)');
+          activeIndex = index; render(activeIndex);
+          if (reduceMotion) setStatus('Step-by-step preview (reduced motion)', 'is-paused');
+        });
+      });
+      playBtn.addEventListener('click', function () { playDemo(); });
+      pauseBtn.addEventListener('click', function () { pauseDemo('Paused (simulated)'); });
+      render(0); setStatus('Ready to preview (simulated)', 'is-paused');
+    })();
+  </script>
+</body>
+</html>
